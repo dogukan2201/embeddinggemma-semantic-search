@@ -4,8 +4,6 @@
 
 **Rank documents by meaning, not keywords, with Google's EmbeddingGemma running entirely in the browser.**
 
-[**Live demo →**](https://embedding-gemma.vercel.app)
-
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white)
