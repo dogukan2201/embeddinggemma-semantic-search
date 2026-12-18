@@ -20,10 +20,6 @@
 
 This app loads [`onnx-community/embeddinggemma-300m-ONNX`](https://huggingface.co/onnx-community/embeddinggemma-300m-ONNX) with Transformers.js and computes sentence embeddings on the client. Enter a query and the app scores every document by embedding similarity and ranks them. No backend and no API key: text never leaves the browser.
 
-## Screenshots
-
-![EmbeddingGemma ranking ten documents for the Red Planet query with two Mars results at the top](docs/embeddinggemma.jpg)
-
 ## Features
 
 - **Client-side inference** with Transformers.js (no server calls after the model download)
